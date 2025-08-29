@@ -1,3 +1,15 @@
+# Go-OceanBase-Driver
+
+This project is a fork of [go-sql-driver/mysql](https://github.com/go-sql-driver/mysql), 
+originally licensed under the Mozilla Public License 2.0.
+This fork includes the following modifications:
+
+### Modified Files:
+- `driver.go` - modify the driver name to "oceanabse"
+- `packets.go` - add clientSupportOracleMode client flag
+- `go.mod` - Changed module name
+
+Original README.md:
 # Go-MySQL-Driver
 
 A MySQL-Driver for Go's [database/sql](https://golang.org/pkg/database/sql/) package
